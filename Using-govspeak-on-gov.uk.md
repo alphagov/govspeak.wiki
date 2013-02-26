@@ -1,6 +1,6 @@
 ##What is govspeak?
 
-Govspeak is a simplified 'markup' language derived from [Markdown](http://daringfireball.net/projects/markdown/syntax "Markdown syntax"), developed by the [Government Digital Service](digital.cabinetoffice.gov.uk) to format content on [GOV.UK](https://www.gov.uk). 
+Govspeak is a simplified 'markup' language derived from [Markdown](http://daringfireball.net/projects/markdown/syntax "Markdown syntax"). It was developed by the [Government Digital Service](digital.cabinetoffice.gov.uk) to use for formatting content on [GOV.UK](https://www.gov.uk). 
 
 ###Resources
 
