@@ -1,20 +1,20 @@
-## What is markdown?
+##What is govspeak?
 
-Markdown is the simplified HTML format we use to format our content on gov.uk
+Govspeak is a simplified 'markup' language derived from [Markdown](http://daringfireball.net/projects/markdown/syntax "Markdown syntax"), developed by the [Government Digital Service](digital.cabinetoffice.gov.uk) to format content on [GOV.UK](https://www.gov.uk). 
 
-Resources:
+###Resources
 
-* http://daringfireball.net/projects/markdown/
 * http://kramdown.rubyforge.org/syntax.html
 * http://warpedvisions.org/projects/markdown-cheat-sheet/
 * http://warpedvisions.org/projects/markdown-cheat-sheet/
 
-Headings
+###Headings
+
 The top-level headings on a page are generally formatted from Panopticon, so you don't need to use H1s anywhere.
 
-##This is an H2 subheading
-###This is an H3 subheading
-####This is an H4 subheading 
+    ##This is an H2 subheading
+    ###This is an H3 subheading
+    ####This is an H4 subheading 
 
 Heading guidelines
 Don't skip heading levels - eg an H2 to an H4 (missing out H3).
