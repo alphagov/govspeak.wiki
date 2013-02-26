@@ -1,16 +1,10 @@
 ##What is govspeak?
 
-Govspeak is a simplified 'markup' language derived from [Markdown](http://daringfireball.net/projects/markdown/syntax "Markdown syntax"). It was developed by the [Government Digital Service](digital.cabinetoffice.gov.uk) to use for formatting content on [GOV.UK](https://www.gov.uk). 
-
-###Resources
-
-* http://kramdown.rubyforge.org/syntax.html
-* http://warpedvisions.org/projects/markdown-cheat-sheet/
-* http://warpedvisions.org/projects/markdown-cheat-sheet/
+Govspeak is a simplified 'markup' language based on [Markdown](http://daringfireball.net/projects/markdown/syntax "Markdown syntax"). It was developed by the [Government Digital Service](digital.cabinetoffice.gov.uk) to use for formatting content on [GOV.UK](https://www.gov.uk). 
 
 ###Headings
 
-The top-level headings on a page are generally formatted from Panopticon, so you don't need to use H1s anywhere.
+The top-level headings on a page are automatically formatted as H1, so you don't need to use this. You can create other heading levels 
 
     ##This is an H2 subheading
     ###This is an H3 subheading
