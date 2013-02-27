@@ -52,19 +52,35 @@ This is what they look like:
 * item 2
 * item 3
 
-List of steps
+##Lists of steps
+
+We only use numbered lists for describing steps as part of a process:
+
+    s1. First step
+    s2. Second step
+    s3. Final step
+
+This is what they look like:
+
 s1. First step
 s2. Second step
 s3. Final step
 
-We don't do numbered lists - if it's a numbered list it should be listed as steps
+Steps need an extra line break after the final step (ie 2 full blank lines). If you don't do this, other markdown directly after them won't work. If you have a subheading after numbered steps, add a line break after this.
 
-Notes:
-Steps need an extra line break after the final step (ie. 2 full blank lines) or other markdown directly afterwards won't work. If you have a subhead after - add a line break after this.
+To add a line break, put two returns at the end of a piece of text.
 
-A line break requires two returns
 To get content on a new line without a line space, ie a 'soft return', put 2 spaces at the end of the first line using the space bar. You won't see anything on the editing view, but when published or previewed you'll see the line break.
-Tables
+
+##Tables
+
+  Fruit | Colour
+  -|-
+  apple | green
+  banana | yellow
+
+Looks like:
+
 Fruit | Colour
 -|-
 apple | green
