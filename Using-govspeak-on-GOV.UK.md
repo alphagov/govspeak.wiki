@@ -4,7 +4,7 @@ Govspeak is a simplified 'markup' language based on [Markdown](http://daringfire
 
 Govspeak was developed by the [Government Digital Service](digital.cabinetoffice.gov.uk) with some extra features that we use to format content on [GOV.UK](https://www.gov.uk). 
 
-###Headings
+##Headings
 
 You can create heading levels using the hash character (#). The number of hashes shows the heading level.
 
