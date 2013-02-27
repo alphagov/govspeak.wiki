@@ -72,12 +72,12 @@ To get content on a new line without a line space, ie a 'soft return', put 2 spa
 
 ##Tables
 
-  Fruit | Colour
-  -|-
-  apple | green
-  banana | yellow
+    Fruit | Colour
+    -|-
+    apple | green
+    banana | yellow
 
-Looks like:
+This is what a table looks like on GOV.UK:
 
 ![Govspeak table](https://docs.google.com/a/digital.cabinet-office.gov.uk/file/d/0B-1L6yOTMVLnbFdMZGdKcW9Tb1k/image?pagenumber=1&w=720)
 
