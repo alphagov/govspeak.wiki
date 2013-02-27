@@ -184,7 +184,7 @@ Always put the longer one first - otherwise PCSOs will pick up the singular only
     **Minicom:** 0845 604 44 34
     $C
 
-This creates a contact box, which looks like:
+This creates a contact box, which looks like this:
 
 <img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/contact.png"/>
 
@@ -196,6 +196,6 @@ This creates a contact box, which looks like:
     London SE1 7DU
     $A
 
-This creates an address box, which looks like:
+This creates an address box, which looks like this:
 
 <img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/address.png"/>
