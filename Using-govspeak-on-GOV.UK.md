@@ -112,7 +112,7 @@ Always add a title for your link. This is vital for accessibility.
 Use '$D' to place download links in a box that shows users they're going to download a file. Always include the file type and size in brackets as part of the link text and title.
 
     $D
-    [Download 'Example form' (PDF, 78KB)](http://example.com/example.pdf "Download 'Example form' (PDF, 78KB)")
+    [Download 'Jobcentre Plus form for employment' (PDF, 78KB)](http://example.com/example.pdf "Download 'Jobcentre Plus form for employment' (PDF, 78KB)")
 
     Something about this form download
     $D
