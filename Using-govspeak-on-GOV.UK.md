@@ -72,6 +72,8 @@ To get content on a new line without a line space, ie a 'soft return', put 2 spa
 
 ##Tables
 
+Create tables by separating headings with a '|' character. Add a row of hyphens for each column separated by '|' character below this. Also use the '|' character to separate items in each row:
+
     Fruit | Colour
     -|-
     apple | green
@@ -81,10 +83,15 @@ This is what a table looks like on GOV.UK:
 
 ![Govspeak table](https://docs.google.com/a/digital.cabinet-office.gov.uk/file/d/0B-1L6yOTMVLnbFdMZGdKcW9Tb1k/image?pagenumber=1&w=720)
 
-Links
+##Links
 
 Internal links:
+    [Income tax rates](/income-tax-rates "Find out more about income tax rates")
+
+This looks like:
+
 [Income tax rates](/income-tax-rates "Find out more about income tax rates")
+
 External links:
 [link text](http://www.example.com "Title text goes here"){:rel="external"}
 Note: Always add a title for your link - vital for accessibility.
