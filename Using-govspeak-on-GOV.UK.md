@@ -97,7 +97,11 @@ This looks like:
 
 For external links, add the external link tag to the end:
 
-    [link text](http://www.example.com "Title text goes here"){:rel="external"}
+    [London Mural Preservation Society](http://londonmuralpreservationsociety.com/){:rel="external"}
+
+This looks like:
+
+<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/external_link.png"/>
 
 Always add a title for your link. This is vital for accessibility.
 
