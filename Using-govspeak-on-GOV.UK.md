@@ -87,7 +87,7 @@ This is what a table looks like on GOV.UK:
 
 ###Internal links
 
-Link text goes within square brackets. The end of the URL path (so without 'https://www.gov.uk') and the link title (in double quotes) come straight after this in brackets, with no spaces in between:
+Link text goes within square brackets. The end of the URL path (so without https://www.gov.uk) and the link title (in double quotes) come straight after this in brackets, with no spaces in between:
 
     [Income tax rates](/income-tax-rates "Find out more about income tax rates")
 
