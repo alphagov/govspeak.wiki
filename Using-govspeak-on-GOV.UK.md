@@ -109,17 +109,19 @@ Always add a title for your link. This is vital for accessibility.
 
 ###Download links
 
+Use '$D' to place download links in a box that shows users they're going to download a file. Always include the file type and size in brackets as part of the link text and title.
+
     $D
-    [An example form download link](http://example.com/ "Example form")
+    [Download 'Example form' (PDF, 78KB)](http://example.com/example.pdf "Download 'Example form' (PDF, 78KB)")
 
     Something about this form download
     $D
 
-This looks like:
+This is what download links look like:
 
 <img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/download.png"/>
 
-When linking to PDFs, don't put the trailing slash '/' at the end, as this 404s the link.
+When linking to PDFs, don't put the trailing slash '/' at the end, as the link won't work.
 
 ###Email links
 
@@ -161,7 +163,7 @@ This looks like:
 
 ##Acronyms:
 
-Put this at the end of the document and all occurrences will be marked up as acronyms:
+List these in the following format at the end of the document and all occurrences will be marked up as acronyms:
 
     *[FCO]: Foreign & Commonwealth Office
 
@@ -190,24 +192,12 @@ This creates a contact box, which looks like:
 
 ##Addresses
 
-If you're directing people to a postal address that they need to write to, use the 'address' markdown. This shows that it's an offline, postal step.
+    $A
+    Hercules House
+    Hercules Road
+    London SE1 7DU
+    $A
 
-Addresses
+This creates an address box, which looks like:
 
-$A
-A postal address format
-Lambeth's Vale
-London SE1 7DU
-$A
-
-Examples
-
-It's helpful to attempt to demonstrate how some of the more complex benefits are worked out - or they can seem arbitrary. To draw this out from the text, and make it vaguely desirable to read, use the 'example' format. You can see how this would work.
-
-$E
-**Example**  
-
-If you look at this page, you'll see all the govspeak commands - in ONE place. Not all over the place, as is traditional.
-$E
-
-Note: Style is: add **Example:** to start of your text in the example box
+<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/address.png"/>
