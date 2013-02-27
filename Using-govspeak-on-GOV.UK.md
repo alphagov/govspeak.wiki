@@ -159,7 +159,7 @@ This looks like:
 
 <img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/example.png"/>
 
-##Acronyms:
+##Acronyms
 
 List these in the following format at the end of the document and all occurrences will be marked up as acronyms:
 
@@ -167,7 +167,7 @@ List these in the following format at the end of the document and all occurrence
 
 This means the full text will appear when users hover of the acronym wherever it occurs on the page.
 
-###Example of acronym usage
+###Example of acronym use
 
 Example: PCSO and PCSOs are both in a piece of content.
 
