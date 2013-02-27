@@ -85,25 +85,33 @@ This is what a table looks like on GOV.UK:
 
 ##Links
 
-Internal links:
+###Internal links
+
     [Income tax rates](/income-tax-rates "Find out more about income tax rates")
 
 This looks like:
 
 [Income tax rates](/income-tax-rates "Find out more about income tax rates")
 
-External links:
-[link text](http://www.example.com "Title text goes here"){:rel="external"}
-Note: Always add a title for your link - vital for accessibility.
+###External links
 
-Download link style:
-$D[link text (PDF, 100KB)](http://example.com "link text goes here"){:rel="external"}$D
+For external links, add the external link tag to the end:
+
+    [link text](http://www.example.com "Title text goes here"){:rel="external"}
+
+Always add a title for your link. This is vital for accessibility.
+
+###Download links
+
+    $D[link text (PDF, 100KB)](http://example.com "link text goes here"){:rel="external"}$D
+
 When linking to PDFs, don't put the trailing slash '/' at the end, as this 404s the link.
 
-Email:
+###Email links
+
 <address@example.com>
 
-Callouts
+##Callouts
 
 To draw attention to content, you can use a variety of callouts. For example, you can put some text in an 'information callout' to indicate that it's something related that's worth knowing.
 
