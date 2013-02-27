@@ -62,9 +62,10 @@ We only use numbered lists for describing steps as part of a process:
 
 This is what they look like:
 
-s1. First step
-s2. Second step
+s1. First step  
+s2. Second step  
 s3. Final step
+
 
 Steps need an extra line break after the final step (ie 2 full blank lines). If you don't do this, other markdown directly after them won't work. If you have a subheading after numbered steps, add a line break after this.
 
