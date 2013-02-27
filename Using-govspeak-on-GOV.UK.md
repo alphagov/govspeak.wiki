@@ -24,8 +24,8 @@ Don't skip heading levels - eg an H2 to an H4 (missing out H3). Don't insert an 
 
 ##Bold and italic
 
-   **round some text** will turn it bold
-   *round some text* will italicise
+    **round some text** will turn it bold
+    *round some text* will italicise
 
 This is what they look like:
 
