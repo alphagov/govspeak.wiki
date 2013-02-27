@@ -72,7 +72,7 @@ To get content on a new line without a line space, ie a 'soft return', put 2 spa
 
 ##Tables
 
-Create tables by separating headings with a '|' character. Add a row of hyphens for each column separated by '|' character below this. Also use the '|' character to separate items in each row:
+Create tables by separating headings with a '|' character. Add a row of hyphens for each column separated by '|' character below this. Then use the '|' character to separate items in each row:
 
     Fruit | Colour
     -|-
