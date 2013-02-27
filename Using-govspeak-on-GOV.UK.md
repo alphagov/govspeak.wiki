@@ -1,33 +1,56 @@
 ##What is govspeak?
 
-Govspeak is a simplified 'markup' language based on [Markdown](http://daringfireball.net/projects/markdown/syntax "Markdown syntax"). It was developed by the [Government Digital Service](digital.cabinetoffice.gov.uk) to use for formatting content on [GOV.UK](https://www.gov.uk). 
+Govspeak is a simplified 'markup' language based on [Markdown](http://daringfireball.net/projects/markdown/syntax "Markdown syntax"). It's designed to be as easy-to-read and easy-to-write as possible, using simple punctuation instead of complicated tags and code.
+
+Govspeak was developed by the [Government Digital Service](digital.cabinetoffice.gov.uk) with some extra features that we use to format content on [GOV.UK](https://www.gov.uk). 
 
 ###Headings
 
-The top-level headings on a page are automatically formatted as H1, so you don't need to use this. You can create other heading levels 
+You can create heading levels using the hash character (#). The number of hashes shows the heading level.
+
+The top-level headings on a page are automatically formatted as H1, so you don't need to use this.
 
     ##This is an H2 subheading
     ###This is an H3 subheading
     ####This is an H4 subheading 
 
-Heading guidelines
-Don't skip heading levels - eg an H2 to an H4 (missing out H3).
-Don't insert an H1 anywhere (as above)
+This is what they look like:
 
-Bold and italic
-**round some text** will turn it bold
-*round some text* will italicise
-Bulleted List
+##This is an H2 subheading
+###This is an H3 subheading
+####This is an H4 subheading 
+
+Don't skip heading levels - eg an H2 to an H4 (missing out H3). Don't insert an H1 anywhere.
+
+##Bold and italic
+
+   **round some text** will turn it bold
+   *round some text* will italicise
+
+This is what they look like:
+
+**some bold**
+*some italics*
+
+##Bulleted lists
+
+Create bulleted lists using asterisks, hyphens or plus signs at the start of each line:
+
+    * asterisk 1
+    * asterisk 2
+    * asterisk 3
+
+    - a hyphen
+    - another hyphen
+
+    + plus signs
+    + more plus signs
+
+This is what they look like:
+
 * item 1
 * item 2
 * item 3
-
-Alternative bullets
-- hyphens
-- hyphens 2
-or
-+ plus signs
-+ more plus signs
 
 List of steps
 s1. First step
