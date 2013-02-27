@@ -56,16 +56,13 @@ This is what they look like:
 
 We only use numbered lists for describing steps as part of a process:
 
-    s1. First step
-    s2. Second step
-    s3. Final step
+    s1. numbers
+    s2. to the start
+    s3. of your list
 
-This is what they look like:
+which looks like
 
-s1. First step  
-s2. Second step  
-s3. Final step
-
+<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/steps.png"/>
 
 Steps need an extra line break after the final step (ie 2 full blank lines). If you don't do this, other markdown directly after them won't work. If you have a subheading after numbered steps, add a line break after this.
 
