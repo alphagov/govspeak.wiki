@@ -175,8 +175,8 @@ Example: PCSO and PCSOs are both in a piece of content.
 
 Always put the longer one first - otherwise PCSOs will pick up the singular only 'Police Community Support Officer'.
 
-*[PCSOs]: Police Community Support Officers
-*[PCSO]: Police Community Support Officer
+    *[PCSOs]: Police Community Support Officers  
+    *[PCSO]: Police Community Support Officer
 
 ##Contacts
 
