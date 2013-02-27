@@ -54,13 +54,13 @@ This is what they look like:
 
 ##Lists of steps
 
-We only use numbered lists for describing steps as part of a process:
+We only use numbered lists for describing steps as part of a process. Do this by adding:
 
     s1. numbers
     s2. to the start
     s3. of your list
 
-which looks like
+This looks like:
 
 <img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/steps.png"/>
 
