@@ -87,6 +87,8 @@ This is what a table looks like on GOV.UK:
 
 ###Internal links
 
+Link text goes within square brackets. The end of the URL path (so without 'https://www.gov.uk') and the link title (in double quotes) come straight after this in brackets, with no spaces in between:
+
     [Income tax rates](/income-tax-rates "Find out more about income tax rates")
 
 This looks like:
@@ -107,11 +109,23 @@ Always add a title for your link. This is vital for accessibility.
 
 ###Download links
 
-    $D[link text (PDF, 100KB)](http://example.com "link text goes here"){:rel="external"}$D
+    $D
+    [An example form download link](http://example.com/ "Example form")
+
+    Something about this form download
+    $D
+
+This looks like:
+
+<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/download.png"/>
 
 When linking to PDFs, don't put the trailing slash '/' at the end, as this 404s the link.
 
 ###Email links
+
+    <address@example.com>
+
+This looks like:
 
 <address@example.com>
 
@@ -119,83 +133,64 @@ When linking to PDFs, don't put the trailing slash '/' at the end, as this 404s 
 
 To draw attention to content, you can use a variety of callouts. For example, you can put some text in an 'information callout' to indicate that it's something related that's worth knowing.
 
-^Your text here^ - creates a callout with an info (i) icon.
-%Your text here% - creates a callout with a warning or alert (!) icon
-@Your text here@ - highlights the enclosed text in yellow
+### Information callouts
 
-$!...$! - answer summary
-Pink summary box
+    ^This is an information callout^
+    
+This looks like:
 
-{::highlight-answer}...{:/highlight-answer} - creates a large pink highlight box with optional preamble text and giant text denoted with **.
+<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/information.png"/>
 
-Example
+### Warning callouts
 
-{::highlight-answer}
-The VAT rate is *20%*
-{:/highlight-answer}
+    %This is a warning callout%
 
-Acronyms:
-*[GDS]: Government Digital Service
-Note: Put this at the end of the document and all occurrences will be marked up as acronyms.
-Example of acronym usage
+This looks like:
 
-Example: PCSO and PCSOs are both in an answer.
+<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/warning.png"/>
+
+### Example callout
+
+    $E
+    **Example**: Open the pod bay doors
+    $E
+
+This looks like:
+
+<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/example.png"/>
+
+##Acronyms:
+
+Put this at the end of the document and all occurrences will be marked up as acronyms:
+
+    *[FCO]: Foreign & Commonwealth Office
+
+This means the full text will appear when users hover of the acronym wherever it occurs on the page.
+
+###Example of acronym usage
+
+Example: PCSO and PCSOs are both in a piece of content.
 
 Always put the longer one first - otherwise PCSOs will pick up the singular only 'Police Community Support Officer'.
 
 *[PCSOs]: Police Community Support Officers
 *[PCSO]: Police Community Support Officer
-Composite places
 
-The above things can be combined to create other kinds of information boxes:
+##Contacts
 
-$P
-$I
-$A
-Hercules House
-Hercules Road
-London SE1 7DU
-$A
+    $C
+    **Student Finance England**
+    **Telephone:** 0845 300 50 90
+    **Minicom:** 0845 604 44 34
+    $C
 
-$AI
-There is access to the building from the street via a ramp.
-$AI
-$I
-$P
-Devolved content sections
-:england:content goes here:england:
-:scotland:content goes here:scotland:
-:london:content goes here:london:
-:wales:content goes here:wales:
-:northern-ireland:content goes here:northern-ireland:
-:england-wales:content goes here:england-wales:
-Contacts
+This creates a contact box, which looks like:
 
-There are 3 different types of contacts and addresses. If you want to use contact details, eg emails, telephone numbers, use the 'contact' markdown.
-If there are multiple numbers (as below), you should prefix the contact details with 'telephone', textphone' etc (but not 'email'). Put the name of the organisation/department at the top. 
-You can add a line break by using a double space at the end of a line.
+<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/contact.png"/>
 
-Simple
+##Addresses
 
-$C 
-**Benefit Enquiry Line**
-020 8692 4730  
-$C 
-
-More detailed
-
-$C 
-**Benefit Enquiry Line**
-<benefit@hmrc.gov.uk>  
-**Telephone:** 020 8692 4730  
-**Textphone:** 0800 243 355  
-Monday to Friday 8am to 8:30pm  
-Sunday 10am to 4pm
-$C
-
-Addresses
-
-If you're directing people to a postal address that they need to write to, use the 'address' markdown. This creates a visual indication that it's an offline, postal step.
+If you're directing people to a postal address that they need to write to, use the 'address' markdown. This shows that it's an offline, postal step.
 
 Addresses
 
