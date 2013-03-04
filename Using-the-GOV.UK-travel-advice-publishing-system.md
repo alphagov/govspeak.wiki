@@ -7,7 +7,7 @@ Go to one of the following URLs to access the preview site or the production sit
 
 You will arrive at the screen below. 
 
-Fig 1a
+**Fig 1a**
 ![Travel advice publisher start page](https://lh4.googleusercontent.com/P-tZH7lNsfwWGIv3v4qLsKX_nVIKLNx2FYvx9ze-XLm0C9FfoQkCQQ3qsmAZSnKSXMPMJz-P1B8yBFDwvHlKVjUK1CRI0FgKfSN5Vd6wGzU63i63SDwRDSC6Vg)
 
 ## 2) Get to the edit it screen 
@@ -15,7 +15,6 @@ Fig 1a
 Start editing a country by clicking on it’s name - you will be taken to the screen below.
 
 **Fig 2a**
-
 ![Country editions](https://lh6.googleusercontent.com/2QX7AR1moSBX9D60bNLbn2grm8oJVbgwXxKzotHJtPH7YkjEK5bO7owku-7WK_FgTwXBddELQJuwoSxeDSv4wDqcWqDQSK-icI0Ugu8j1aanpxIzEQcByoxy8Q)
 
 The screen above outlines the different versions of the travel advice guide for the country you’ve chosen.
@@ -26,15 +25,14 @@ Otherwise, click the ‘Create a new edition’ button to create a new version o
 
 See glossary for an explanation of versions.
 
-fig 2b
+**Fig 2b**
+![Creating a new edition](https://lh5.googleusercontent.com/IJIWnwWgqz-mXaL6a1VAR-bOlqwbnh_q9lrRvBrbKdKc_2Bgd35vN3cBwWfyA-5xrc1Z7W97ZarQiGV1OEih0-sy5trl8pjMIRJOaudks-1Q8mmWZR6xetVafA)
 
-3) Editing a page
+## 3) Editing a page
 
-Like all content on GOV.UK, the travel advice is written and formatting using ‘govspeak’ - a simplified 'markup' language that lets us easily and consistent use a standard set of styles and formats across the site.
+Like all content on GOV.UK, the travel advice is written and formatting using ‘[govspeak](https://github.com/alphagov/govspeak/wiki/Using-govspeak-on-GOV.UK "Using govspeak on GOV.UK")’ - a simplified 'markup' language that lets us easily and consistent use a standard set of styles and formats across the site.
 
-See https://github.com/alphagov/govspeak/wiki/Using-govspeak-on-GOV.UK 
-
-a. Once you’ve clicked ‘edit’ or you’ve ‘Created a new edition’, you’ll get to the edit screen (see fig 3a) - this is where you can start making changes and adding pages to the travel advice guide you’ve selected.
+Once you’ve clicked ‘edit’ or you’ve ‘Created a new edition’, you’ll get to the edit screen (see fig 3a) - this is where you can start making changes and adding pages to the travel advice guide you’ve selected.
 
 Fig 3a
 
