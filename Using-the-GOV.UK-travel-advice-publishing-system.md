@@ -30,66 +30,58 @@ See the glossary for an explanation of versions.
 
 ## 3) Editing a page
 
-> Like all content on GOV.UK, travel advice is written and formatted using ‘govspeak’ - a simplified 'markup' language that lets us easily and consistent use a standard set of styles and formats across the site. There's a [separate guide about govspeak](https://github.com/alphagov/govspeak/wiki/Using-govspeak-on-GOV.UK "Using govspeak on GOV.UK").
+> Like all content on GOV.UK, travel advice is written and formatted using ‘govspeak’ - a simplified 'markup' language that lets us easily and consistently apply a standard set of styles and formats across the site. There's a [separate guide about govspeak](https://github.com/alphagov/govspeak/wiki/Using-govspeak-on-GOV.UK "Using govspeak on GOV.UK").
 
-Once you’ve clicked ‘edit’ or you’ve ‘Created a new edition’, you’ll get to the edit screen (see fig 3a) - this is where you can start making changes and adding pages to the travel advice guide you’ve selected.
+Once you’ve clicked ‘edit’ or created a new edition, you’ll get to the edit screen (see fig 3a) - this is where you can start making changes and adding pages to the travel advice guide you’ve selected.
 
-Fig 3a
+**Fig 3a**
+![Editing a country](https://lh4.googleusercontent.com/DQT8ZlFJeanrav_FJ0OCOssjs73R3-jN98_BXiiY5zn9e5iafMyEhq7sWvkREMGyUzAMS6d_prkMXXOtXO9YPYE3L_n9Vku3bK3dfik1fw0NL5wcVmPHrsVGnQ)
 
 The edit page has a list of editable fields, which are explained below:
 
-Title
+### Title
 This is the heading that will appear in the search results. The heading on the actual page is locked, and shouldn’t need to be changed. 
 
-Search description
+### Search description
 When a user searches for the page, the search description will appear beneath the page title in the search results - it will give them a brief overview of the page.
 
-Change description
+### Change description
 Note down what changes you have made to the page - this will prevent people making the same changes again.
 
-Map image
+### Map image
 Upload an image of a map by clicking ‘choose file’. You should make sure it has the right dimensions to fit on the site (images should be no larger than 430 x 450, and should be as close to this size as possible).
 
-Alert status
+### Alert status
 Click the relevant box and the status will automatically appear on the summary page of the country
 
-Summary
+### Summary
 Add to text to this box that will appear on the summary page.
 
-Parts
+### Parts
 Parts are simply pages in the guide - it might be that all the required pages are already added and you just need to make an edit to the text. It might be that you need to add a new page - in this instance just click ‘Add new part’ (see fig 3b).
 
 Each part has a title field and a body field. The title will appear below the main country heading, eg. Safety and security (see fig 3c)
 
-Fig 3b                                                                 Fig 3c
+Fig 3b
 
 
+Fig 3c
 
 
-
-
-
-
-
-
-
-3) Save and preview
+## 3) Save and preview
 
 Once you’ve made the edits to the text, click ‘save’ or ‘cancel’ at the bottom of the screen. 
 
 
 To Preview, click ‘Preview saved version’ in the bottom-righthand corner of the screen.
 
-The first time you do this, you’ll be prompted for your ‘betademo’ login. Enter:
+The first time you do this, you’ll be prompted for your ‘betademo’ login. If you don't have this,
 
-Username: betademo
-Password: nottobeshared
-Once you’re happy, click on ‘Save and publish’. If you need to make further
-changes you’ll need to create a new edition of the guide.
+Once you’re happy, click on ‘Save and publish’. If you need to make further changes you’ll need to create a new edition of the guide.
 
 
 
-4) Glossary
+## 4) Glossary
 
 Travel advice guide
 Each country has a travel advice guide - this is the collection of pages for each country, eg summary, safety and security, health etc.
