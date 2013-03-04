@@ -165,7 +165,7 @@ Use these to sum up content in the 'quick answer' format in 1 or 2 sentences at 
 
 $! This is an answer summary. $!
 
-There's an example of what this looks like in the quick answer on [Child Benefit rates](https://www.gov.uk/child-benefit-rates "Child benefit rates quick answer")
+There's an example of what this looks like in the quick answer on [Child Benefit rates](https://www.gov.uk/child-benefit-rates "Child benefit rates quick answer").
 
 ##Acronyms
 
