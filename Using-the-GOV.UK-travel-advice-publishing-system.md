@@ -10,7 +10,7 @@ You will arrive at the screen below.
 **Fig 1a**
 ![Travel advice publisher start page](https://lh4.googleusercontent.com/P-tZH7lNsfwWGIv3v4qLsKX_nVIKLNx2FYvx9ze-XLm0C9FfoQkCQQ3qsmAZSnKSXMPMJz-P1B8yBFDwvHlKVjUK1CRI0FgKfSN5Vd6wGzU63i63SDwRDSC6Vg)
 
-## 2) Get to the edit it screen 
+## 2) Country pages 
 
 Start editing a country by clicking on it’s name - you will be taken to the screen below.
 
@@ -19,18 +19,18 @@ Start editing a country by clicking on it’s name - you will be taken to the sc
 
 The screen above outlines the different versions of the travel advice guide for the country you’ve chosen.
 
-If a version is currently being worked on, click ‘edit’ on the righthand side to continue working on it. 
+If a version is currently being worked on, click ‘edit’ on the right-hand side to continue working on it. 
 
 Otherwise, click the ‘Create a new edition’ button to create a new version of the guide (see fig 2b). 
 
-See glossary for an explanation of versions.
+See the glossary for an explanation of versions.
 
 **Fig 2b**
 ![Creating a new edition](https://lh5.googleusercontent.com/IJIWnwWgqz-mXaL6a1VAR-bOlqwbnh_q9lrRvBrbKdKc_2Bgd35vN3cBwWfyA-5xrc1Z7W97ZarQiGV1OEih0-sy5trl8pjMIRJOaudks-1Q8mmWZR6xetVafA)
 
 ## 3) Editing a page
 
-Like all content on GOV.UK, the travel advice is written and formatting using ‘[govspeak](https://github.com/alphagov/govspeak/wiki/Using-govspeak-on-GOV.UK "Using govspeak on GOV.UK")’ - a simplified 'markup' language that lets us easily and consistent use a standard set of styles and formats across the site.
+^Like all content on GOV.UK, travel advice is written and formatted using ‘govspeak’ - a simplified 'markup' language that lets us easily and consistent use a standard set of styles and formats across the site. There's a [separate guide about govspeak](https://github.com/alphagov/govspeak/wiki/Using-govspeak-on-GOV.UK "Using govspeak on GOV.UK").^
 
 Once you’ve clicked ‘edit’ or you’ve ‘Created a new edition’, you’ll get to the edit screen (see fig 3a) - this is where you can start making changes and adding pages to the travel advice guide you’ve selected.
 
