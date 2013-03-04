@@ -8,7 +8,7 @@ Go to one of the following URLs to access the preview site or the production sit
 You will arrive at the screen below. 
 
 Fig 1a
-
+![Travel advice publisher start page](https://lh4.googleusercontent.com/P-tZH7lNsfwWGIv3v4qLsKX_nVIKLNx2FYvx9ze-XLm0C9FfoQkCQQ3qsmAZSnKSXMPMJz-P1B8yBFDwvHlKVjUK1CRI0FgKfSN5Vd6wGzU63i63SDwRDSC6Vg)
 
 2) Get to the edit screen 
 
