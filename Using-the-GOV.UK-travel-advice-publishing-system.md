@@ -10,14 +10,13 @@ You will arrive at the screen below.
 Fig 1a
 ![Travel advice publisher start page](https://lh4.googleusercontent.com/P-tZH7lNsfwWGIv3v4qLsKX_nVIKLNx2FYvx9ze-XLm0C9FfoQkCQQ3qsmAZSnKSXMPMJz-P1B8yBFDwvHlKVjUK1CRI0FgKfSN5Vd6wGzU63i63SDwRDSC6Vg)
 
-2) Get to the edit screen 
+## 2) Get to the edit it screen 
 
 Start editing a country by clicking on it’s name - you will be taken to the screen below.
 
+**Fig 2a**
 
-
-
-fig 2a
+![Country editions](https://lh6.googleusercontent.com/2QX7AR1moSBX9D60bNLbn2grm8oJVbgwXxKzotHJtPH7YkjEK5bO7owku-7WK_FgTwXBddELQJuwoSxeDSv4wDqcWqDQSK-icI0Ugu8j1aanpxIzEQcByoxy8Q)
 
 The screen above outlines the different versions of the travel advice guide for the country you’ve chosen.
 
