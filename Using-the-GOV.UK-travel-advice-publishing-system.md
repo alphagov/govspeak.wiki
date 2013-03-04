@@ -30,7 +30,7 @@ See the glossary for an explanation of versions.
 
 ## 3) Editing a page
 
-^Like all content on GOV.UK, travel advice is written and formatted using ‘govspeak’ - a simplified 'markup' language that lets us easily and consistent use a standard set of styles and formats across the site. There's a [separate guide about govspeak](https://github.com/alphagov/govspeak/wiki/Using-govspeak-on-GOV.UK "Using govspeak on GOV.UK").^
+> Like all content on GOV.UK, travel advice is written and formatted using ‘govspeak’ - a simplified 'markup' language that lets us easily and consistent use a standard set of styles and formats across the site. There's a [separate guide about govspeak](https://github.com/alphagov/govspeak/wiki/Using-govspeak-on-GOV.UK "Using govspeak on GOV.UK").
 
 Once you’ve clicked ‘edit’ or you’ve ‘Created a new edition’, you’ll get to the edit screen (see fig 3a) - this is where you can start making changes and adding pages to the travel advice guide you’ve selected.
 
