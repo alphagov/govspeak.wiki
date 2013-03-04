@@ -159,6 +159,14 @@ This looks like:
 
 <img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/example.png"/>
 
+##Answer summaries
+
+Use these to sum up content in the 'quick answer' format in 1 or 2 sentences at the top of the page by adding '$!' to the start and end of the text. Don't use this anywhere else, or in any other formats.
+
+$! This is an answer summary. $!
+
+There's an example of what this looks like in the quick answer on [Child Benefit rates](https://www.gov.uk/child-benefit-rates "Child benefit rates quick answer")
+
 ##Acronyms
 
 List these in the following format at the end of the document and all occurrences will be marked up as acronyms:
