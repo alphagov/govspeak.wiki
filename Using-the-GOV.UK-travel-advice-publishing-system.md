@@ -1,0 +1,101 @@
+## 1) Log on
+
+Go to one of the following URLs to access the preview site or the production site:
+
+* Preview: https://signon.preview.alphagov.co.uk/users/sign_in
+* Production: https://signon.production.alphagov.co.uk/users/sign_in
+
+You will arrive at the screen below. 
+
+Fig 1a
+
+
+2) Get to the edit screen 
+
+Start editing a country by clicking on it’s name - you will be taken to the screen below.
+
+
+
+
+fig 2a
+
+The screen above outlines the different versions of the travel advice guide for the country you’ve chosen.
+
+If a version is currently being worked on, click ‘edit’ on the righthand side to continue working on it. 
+
+Otherwise, click the ‘Create a new edition’ button to create a new version of the guide (see fig 2b). 
+
+See glossary for an explanation of versions.
+
+fig 2b
+
+3) Editing a page
+
+Like all content on GOV.UK, the travel advice is written and formatting using ‘govspeak’ - a simplified 'markup' language that lets us easily and consistent use a standard set of styles and formats across the site.
+
+See https://github.com/alphagov/govspeak/wiki/Using-govspeak-on-GOV.UK 
+
+a. Once you’ve clicked ‘edit’ or you’ve ‘Created a new edition’, you’ll get to the edit screen (see fig 3a) - this is where you can start making changes and adding pages to the travel advice guide you’ve selected.
+
+Fig 3a
+
+The edit page has a list of editable fields, which are explained below:
+
+Title
+This is the heading that will appear in the search results. The heading on the actual page is locked, and shouldn’t need to be changed. 
+
+Search description
+When a user searches for the page, the search description will appear beneath the page title in the search results - it will give them a brief overview of the page.
+
+Change description
+Note down what changes you have made to the page - this will prevent people making the same changes again.
+
+Map image
+Upload an image of a map by clicking ‘choose file’. You should make sure it has the right dimensions to fit on the site (images should be no larger than 430 x 450, and should be as close to this size as possible).
+
+Alert status
+Click the relevant box and the status will automatically appear on the summary page of the country
+
+Summary
+Add to text to this box that will appear on the summary page.
+
+Parts
+Parts are simply pages in the guide - it might be that all the required pages are already added and you just need to make an edit to the text. It might be that you need to add a new page - in this instance just click ‘Add new part’ (see fig 3b).
+
+Each part has a title field and a body field. The title will appear below the main country heading, eg. Safety and security (see fig 3c)
+
+Fig 3b                                                                 Fig 3c
+
+
+
+
+
+
+
+
+
+
+
+3) Save and preview
+
+Once you’ve made the edits to the text, click ‘save’ or ‘cancel’ at the bottom of the screen. 
+
+
+To Preview, click ‘Preview saved version’ in the bottom-righthand corner of the screen.
+
+The first time you do this, you’ll be prompted for your ‘betademo’ login. Enter:
+
+Username: betademo
+Password: nottobeshared
+Once you’re happy, click on ‘Save and publish’. If you need to make further
+changes you’ll need to create a new edition of the guide.
+
+
+
+4) Glossary
+
+Travel advice guide
+Each country has a travel advice guide - this is the collection of pages for each country, eg summary, safety and security, health etc.
+
+Version
+Versions are used to manage updates. Whenever a version is published, a new version will need to be created to make any further updates. Old versions will be archived once a new version is published. 
