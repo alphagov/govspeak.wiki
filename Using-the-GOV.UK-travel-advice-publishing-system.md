@@ -60,13 +60,13 @@ Add to text to this box that will appear on the summary page.
 ### Parts
 Parts are simply pages in the guide - it might be that all the required pages are already added and you just need to make an edit to the text. It might be that you need to add a new page - in this instance just click ‘Add new part’ (see fig 3b).
 
-Each part has a title field and a body field. The title will appear below the main country heading, eg. Safety and security (see fig 3c)
+Each part has a title field and a body field. The title will appear below the main country heading, eg 'Safety and security' (see fig 3c)
 
 Fig 3b
-
+![Guide parts in publisher](https://lh4.googleusercontent.com/NZfx6B3ND1xo8_CTBCtXurCQupQdZiw8rkOYmMEQyI8dHZmE35lJYmLd2C4Ioa4vrIXQ3KlxYJVL7qCRacSRPY9Wu4EIZZBlPUQrDz6iqHFg8k7upzK2rK_nCw)
 
 Fig 3c
-
+![Guide parts in preview](https://lh6.googleusercontent.com/tANjaNwLP6In1fKZevBnFnedj5KUtighuDhZAzswvD5634-FqjbA6AELxaKXP-f0kcTZzPyU0NzcA4Cmhz-VksfO5qGvP00DxMT_0F16I7LpkZ9L6ccS_tmb0w)
 
 You can move parts around to change the order they appear in the guide by dragging and dropping.
 
@@ -74,19 +74,16 @@ You can move parts around to change the order they appear in the guide by draggi
 
 Once you’ve made the edits to the text, click ‘save’ or ‘cancel’ at the bottom of the screen. 
 
-
-To Preview, click ‘Preview saved version’ in the bottom-righthand corner of the screen.
+To preview, click ‘Preview saved version’ in the bottom-right-hand corner of the screen.
 
 The first time you do this, you’ll be prompted for your ‘betademo’ login (provided separately).
 
 Once you’re happy, click on ‘Save and publish’. If you need to make further changes you’ll need to create a new edition of the guide.
 
-
-
 ## 4) Glossary
 
-Travel advice guide
+### Travel advice guide
 Each country has a travel advice guide - this is the collection of pages for each country, eg summary, safety and security, health etc.
 
-Version
+### Version
 Versions are used to manage updates. Whenever a version is published, a new version will need to be created to make any further updates. Old versions will be archived once a new version is published. 
