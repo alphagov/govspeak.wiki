@@ -14,7 +14,7 @@ You will arrive at the screen below.
 
 ## 2) Country pages 
 
-Start editing a country by clicking on it’s name - you will be taken to the screen below.
+Start editing a country by clicking on its name - you will be taken to the screen below.
 
 **Fig 2a**
 ![Country editions](https://lh6.googleusercontent.com/2QX7AR1moSBX9D60bNLbn2grm8oJVbgwXxKzotHJtPH7YkjEK5bO7owku-7WK_FgTwXBddELQJuwoSxeDSv4wDqcWqDQSK-icI0Ugu8j1aanpxIzEQcByoxy8Q)
