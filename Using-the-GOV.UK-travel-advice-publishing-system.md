@@ -27,7 +27,7 @@ Otherwise, click the ‘Create new edition’ button to create a new version of 
 
 See the glossary for an explanation of versions.
 
-**Fig 2b**
+**Fig 2b**  
 ![Creating a new edition](https://lh5.googleusercontent.com/IJIWnwWgqz-mXaL6a1VAR-bOlqwbnh_q9lrRvBrbKdKc_2Bgd35vN3cBwWfyA-5xrc1Z7W97ZarQiGV1OEih0-sy5trl8pjMIRJOaudks-1Q8mmWZR6xetVafA)
 
 ## 3) Editing a page
