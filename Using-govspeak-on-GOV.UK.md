@@ -81,7 +81,7 @@ Create tables by separating headings with a '|' character. Add a row of hyphens 
 
 This is what a table looks like on GOV.UK:
 
-![Govspeak table](https://docs.google.com/a/digital.cabinet-office.gov.uk/file/d/0B-1L6yOTMVLnbFdMZGdKcW9Tb1k/image?pagenumber=1&w=720)
+![Govspeak table](https://lh3.googleusercontent.com/nIoQuct82LmCfnYO9YQ6XsKX76_m6WWZmBgypmOfmuPmFKhT8kZWTJRqJuqJVB5OUyL9qRT_em0zJQIeWaVNz0MZXp98gOhtbzfTtUDgDCO24ceTW9NZnpWrBw)
 
 ##Links
 
