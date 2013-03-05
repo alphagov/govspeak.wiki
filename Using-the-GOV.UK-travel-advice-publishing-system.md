@@ -23,7 +23,7 @@ This screen lists the current and all previous versions of the travel advice gui
 
 If a version is currently being worked on, click ‘edit’ on the right-hand side to continue working on it. 
 
-Otherwise, click the ‘Create a new edition’ button to create a new version of the guide (see fig 2b). 
+Otherwise, click the ‘Create new edition’ button to create a new version of the guide (see fig 2b). 
 
 See the glossary for an explanation of versions.
 
