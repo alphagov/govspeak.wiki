@@ -17,7 +17,7 @@ Start editing a country by clicking on it’s name - you will be taken to the sc
 **Fig 2a**
 ![Country editions](https://lh6.googleusercontent.com/2QX7AR1moSBX9D60bNLbn2grm8oJVbgwXxKzotHJtPH7YkjEK5bO7owku-7WK_FgTwXBddELQJuwoSxeDSv4wDqcWqDQSK-icI0Ugu8j1aanpxIzEQcByoxy8Q)
 
-The screen above outlines the different versions of the travel advice guide for the country you’ve chosen.
+This screen lists the current and all previous versions of the travel advice guide for the country you’ve chosen.
 
 If a version is currently being worked on, click ‘edit’ on the right-hand side to continue working on it. 
 
@@ -52,7 +52,7 @@ Note down what changes you have made to the page - this will prevent people maki
 Upload an image of a map by clicking ‘choose file’. You should make sure it has the right dimensions to fit on the site (images should be no larger than 430 x 450, and should be as close to this size as possible).
 
 ### Alert status
-Click the relevant box and the status will automatically appear on the summary page of the country
+Click the relevant box and the status will automatically appear on the country's summary page.
 
 ### Summary
 Add to text to this box that will appear on the summary page.
@@ -68,6 +68,8 @@ Fig 3b
 Fig 3c
 
 
+You can move parts around to change the order they appear in the guide by dragging and dropping.
+
 ## 3) Save and preview
 
 Once you’ve made the edits to the text, click ‘save’ or ‘cancel’ at the bottom of the screen. 
@@ -75,7 +77,7 @@ Once you’ve made the edits to the text, click ‘save’ or ‘cancel’ at th
 
 To Preview, click ‘Preview saved version’ in the bottom-righthand corner of the screen.
 
-The first time you do this, you’ll be prompted for your ‘betademo’ login. If you don't have this,
+The first time you do this, you’ll be prompted for your ‘betademo’ login (provided separately).
 
 Once you’re happy, click on ‘Save and publish’. If you need to make further changes you’ll need to create a new edition of the guide.
 
