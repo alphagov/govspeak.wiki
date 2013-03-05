@@ -64,10 +64,10 @@ Parts are simply pages in the guide - it might be that all the required pages ar
 
 Each part has a title field and a body field. The title will appear below the main country heading, eg 'Safety and security' (see fig 3c)
 
-Fig 3b
+**Fig 3b**  
 ![Guide parts in publisher](https://lh4.googleusercontent.com/NZfx6B3ND1xo8_CTBCtXurCQupQdZiw8rkOYmMEQyI8dHZmE35lJYmLd2C4Ioa4vrIXQ3KlxYJVL7qCRacSRPY9Wu4EIZZBlPUQrDz6iqHFg8k7upzK2rK_nCw)
 
-Fig 3c
+**Fig 3c**  
 ![Guide parts in preview](https://lh6.googleusercontent.com/tANjaNwLP6In1fKZevBnFnedj5KUtighuDhZAzswvD5634-FqjbA6AELxaKXP-f0kcTZzPyU0NzcA4Cmhz-VksfO5qGvP00DxMT_0F16I7LpkZ9L6ccS_tmb0w)
 
 You can move parts around to change the order they appear in the guide by dragging and dropping.
