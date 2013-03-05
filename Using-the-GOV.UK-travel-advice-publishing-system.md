@@ -39,7 +39,7 @@ Once you’ve clicked ‘edit’ or created a new edition, you’ll get to the e
 **Fig 3a**
 ![Editing a country](https://lh4.googleusercontent.com/DQT8ZlFJeanrav_FJ0OCOssjs73R3-jN98_BXiiY5zn9e5iafMyEhq7sWvkREMGyUzAMS6d_prkMXXOtXO9YPYE3L_n9Vku3bK3dfik1fw0NL5wcVmPHrsVGnQ)
 
-The edit page has a list of editable fields, which are explained below:
+The edit page has a list of editable fields.
 
 ### Title
 This is the heading that will appear in the search results. The heading on the actual page is locked, and shouldn’t need to be changed. 
