@@ -72,17 +72,19 @@ Each part has a title field and a body field. The title will appear below the ma
 
 You can move parts around to change the order they appear in the guide by dragging and dropping.
 
-## 3) Save and preview
+## 4) Save and preview
 
 Once you’ve made the edits to the text, click ‘save’ or ‘cancel’ at the bottom of the screen. 
 
 To preview, click ‘Preview saved version’ in the bottom-right-hand corner of the screen.
 
-The first time you do this, you’ll be prompted for your ‘betademo’ login (provided separately).
+The first time you do this, you’ll see a message saying that the server requires another username and password (which will be provided separately):
+
+![Authentication message](https://lh5.googleusercontent.com/4MKpu1wSK5IPliiDSSGkZFbmlCJS5-8ng32nO-xlOZFWJmP7s6o3eSFoEuO4A8V0s6whvlWhxEOc317zOGCXY5cjszVMUK6Hp6EMcV8mYBQ2tofiqacnKy_kNA)
 
 Once you’re happy, click on ‘Save and publish’. If you need to make further changes you’ll need to create a new edition of the guide.
 
-## 4) Glossary
+## 5) Glossary
 
 ### Travel advice guide
 Each country has a travel advice guide - this is the collection of pages for each country, eg summary, safety and security, health etc.
