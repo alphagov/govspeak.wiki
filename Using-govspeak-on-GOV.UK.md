@@ -99,11 +99,11 @@ This looks like:
 
 For external links, add the external link tag to the end:
 
-    [London Mural Preservation Society](http://londonmuralpreservationsociety.com/){:rel="external"}
+    [London Mural Preservation Society](http://londonmuralpreservationsociety.com/ "London Mural Preservation Society"){:rel="external"}
 
 This looks like:
 
-<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/external_link.png"/>
+![London Mural Preservation Society](https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/external_link.png)
 
 Always add a title for your link. This is vital for accessibility.
 
