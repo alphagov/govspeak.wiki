@@ -5,6 +5,8 @@ Go to one of the following URLs to access the preview site or the production sit
 * Preview: https://signon.preview.alphagov.co.uk/users/sign_in
 * Production: https://signon.production.alphagov.co.uk/users/sign_in
 
+Log in using your username and password (provided separately).
+
 You will arrive at the screen below. 
 
 **Fig 1a**
