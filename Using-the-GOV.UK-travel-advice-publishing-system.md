@@ -1,11 +1,6 @@
 ## 1) Log on
 
-Go to one of the following URLs to access the preview site or the production site:
-
-* Preview: https://signon.preview.alphagov.co.uk/users/sign_in
-* Production: https://signon.production.alphagov.co.uk/users/sign_in
-
-Log in using your username and password (provided separately).
+Go to the preview or the production site using the relevant 'signon' URL, and log in using your username and password (these details should have been provided separately by GDS).
 
 You will arrive at the screen below. 
 
