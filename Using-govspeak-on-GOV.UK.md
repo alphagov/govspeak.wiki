@@ -1,6 +1,6 @@
 ##What is govspeak?
 
-Govspeak is a simplified 'markup' language based on [Markdown](http://daringfireball.net/projects/markdown/syntax "Markdown syntax"). It's designed to be as easy-to-read and easy-to-write as possible, using simple punctuation instead of complicated tags and code.
+Govspeak is a simplified 'markup' language based on [Markdown](http://daringfireball.net/projects/markdown/syntax). It's designed to be as easy-to-read and easy-to-write as possible, using simple punctuation instead of complicated tags and code.
 
 Govspeak was developed by the [Government Digital Service](digital.cabinetoffice.gov.uk) with some extra features that we use to format content on [GOV.UK](https://www.gov.uk). 
 
@@ -87,32 +87,30 @@ This is what a table looks like on GOV.UK:
 
 ###Internal links
 
-Link text goes within square brackets. The end of the URL path (so without https://www.gov.uk) and the link title (in double quotes) come straight after this in brackets, with no spaces in between:
+The end of the URL path (so without https://www.gov.uk) comes straight after this in brackets, with no spaces in between:
 
-    [Income tax rates](/income-tax-rates "Find out more about income tax rates")
+    [Income tax rates](/income-tax-rates)
 
 This looks like:
 
-[Income tax rates](/income-tax-rates "Find out more about income tax rates")
+[Income tax rates](/income-tax-rates)
 
 ###External links
 
-For external links, add the external link tag to the end:
+For external links, you need to include the full URL with http:// or www:
 
-    [London Mural Preservation Society](http://londonmuralpreservationsociety.com/ "London Mural Preservation Society"){:rel="external"}
+    [London Mural Preservation Society](http://londonmuralpreservationsociety.com/)
 
 This looks like:
 
 ![London Mural Preservation Society](https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/external_link.png)
 
-Always add a title for your link. This is vital for accessibility.
-
 ###Download links
 
-Use '$D' to place download links in a box that shows users they're going to download a file. Always include the file type and size in brackets as part of the link text and title.
+Use '$D' to place download links in a box that shows users they're going to download a file. Always include the file type and size in brackets as part of the link text and title. 
 
     $D
-    [Download 'Jobcentre Plus form for employment' (PDF, 43KB)](http://example.com/example.pdf "Download 'Jobcentre Plus form for employment' (PDF, 43KB)")
+    [Download 'Jobcentre Plus form for employment' (PDF, 43KB)](http://example.com/example.pdf)
     $D
 
 This is what download links look like:
@@ -120,6 +118,8 @@ This is what download links look like:
 <img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/download.png"/>
 
 When linking to PDFs, don't put the trailing slash '/' at the end, as the link won't work.
+
+This is only used for external download files. If the file is hosted on Inside Government, it should link to the splash page as an internal link.
 
 ###Email links
 
@@ -165,7 +165,7 @@ Use these to sum up content in the 'quick answer' format in 1 or 2 sentences at 
 
 $! This is an answer summary. $!
 
-There's an example of what this looks like in the quick answer on [Child Benefit rates](https://www.gov.uk/child-benefit-rates "Child benefit rates quick answer").
+There's an example of what this looks like in the quick answer on [Child Benefit rates](https://www.gov.uk/child-benefit-rates).
 
 ##Acronyms
 
@@ -188,9 +188,11 @@ Always put the longer one first - otherwise PCSOs will pick up the singular only
 
     $C
     **Student Finance England**
-    **Telephone:** 0845 300 50 90
-    **Minicom:** 0845 604 44 34
+    Telephone: 0845 300 50 90
+    Minicom: 0845 604 44 34
     $C
+
+Remember to add a call charges link when there are telephone numbers. 
 
 This creates a contact box, which looks like this:
 
