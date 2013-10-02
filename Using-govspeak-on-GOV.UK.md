@@ -139,7 +139,7 @@ To draw attention to content, you can use a variety of callouts. For example, yo
     
 This looks like:
 
-<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/information.png"/>
+<img src="https://raw.github.com/alphagov/govspeak/9912e3e1f37439926a1b2bbbd028ae70b7e10547/assets/information_callout.png"/>
 
 ### Warning callouts
 
@@ -147,7 +147,7 @@ This looks like:
 
 This looks like:
 
-<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/warning.png"/>
+<img src="https://raw.github.com/alphagov/govspeak/9912e3e1f37439926a1b2bbbd028ae70b7e10547/assets/warning_callout.png"/>
 
 ### Example callout
 
@@ -157,7 +157,7 @@ This looks like:
 
 This looks like:
 
-<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/example.png"/>
+<img src="https://raw.github.com/alphagov/govspeak/9912e3e1f37439926a1b2bbbd028ae70b7e10547/assets/example.png"/>
 
 ##Answer summaries
 
@@ -196,7 +196,7 @@ Remember to add a call charges link when there are telephone numbers.
 
 This creates a contact box, which looks like this:
 
-<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/contact.png"/>
+<img src="https://raw.github.com/alphagov/govspeak/9912e3e1f37439926a1b2bbbd028ae70b7e10547/assets/contact_details.png"/>
 
 ##Addresses
 
