@@ -66,9 +66,7 @@ This looks like:
 
 Steps need an extra line break after the final step (ie 2 full blank lines). If you don't do this, other markdown directly after them won't work. If you have a subheading after numbered steps, add a line break after this.
 
-To add a line break, put two returns at the end of a piece of text.
-
-To get content on a new line without a line space, ie a 'soft return', put 2 spaces at the end of the first line using the space bar. You won't see anything on the editing view, but when published or previewed you'll see the line break.
+To add a line break, put 2 spaces at the end of a piece of text.
 
 ##Tables
 
@@ -135,7 +133,7 @@ To draw attention to content, you can use a variety of callouts. For example, yo
 
 ### Information callouts
 
-    ^This is an information callout^
+    ^This is an information callout.^
     
 This looks like:
 
@@ -143,7 +141,7 @@ This looks like:
 
 ### Warning callouts
 
-    %This is a warning callout%
+    %This is a warning callout.%
 
 This looks like:
 
@@ -152,7 +150,7 @@ This looks like:
 ### Example callout
 
     $E
-    **Example**: Open the pod bay doors
+    **Example**: Open the pod bay doors.
     $E
 
 This looks like:
@@ -171,7 +169,7 @@ There's an example of what this looks like in the quick answer on [Child Benefit
 
 List these in the following format at the end of the document and all occurrences will be marked up as acronyms:
 
-    *[FCO]: Foreign & Commonwealth Office
+    *[FCO]: Foreign and Commonwealth Office
 
 This means the full text will appear when users hover of the acronym wherever it occurs on the page.
 
@@ -190,6 +188,8 @@ Always put the longer one first - otherwise PCSOs will pick up the singular only
     **Student Finance England**
     Telephone: 0845 300 50 90
     Minicom: 0845 604 44 34
+    Monday to Friday, 9am to 5pm
+    [Find out about call charges](/call-charges)
     $C
 
 Remember to add a call charges link when there are telephone numbers. 
