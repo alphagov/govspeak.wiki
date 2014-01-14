@@ -2,7 +2,7 @@
 
 Govspeak is a simplified 'markup' language based on [Markdown](http://daringfireball.net/projects/markdown/syntax). It's designed to be as easy-to-read and easy-to-write as possible, using simple punctuation instead of complicated tags and code.
 
-Govspeak was developed by the [Government Digital Service](digital.cabinetoffice.gov.uk) with some extra features that we use to format content on [GOV.UK](https://www.gov.uk). 
+Govspeak was developed by the [Government Digital Service](digital.cabinetoffice.gov.uk) with some extra features that we use to format content on [GOV.UK.](https://www.gov.uk)
 
 ##Headings
 
@@ -32,6 +32,10 @@ This is what they look like:
 **some bold**
 *some italics*
 
+##Line breaks
+
+To add a line break (a 'soft return', but not a new paragraph), put 2 spaces at the end of a piece of text.
+
 ##Bulleted lists
 
 Create bulleted lists using asterisks, hyphens or plus signs at the start of each line:
@@ -56,17 +60,19 @@ This is what they look like:
 
 We only use numbered lists for describing steps as part of a process. Do this by adding:
 
-    s1. numbers
-    s2. to the start
-    s3. of your list
+    s1. Add numbers.
+    s2. Check numbers.
+    s3. Love numbers.
 
 This looks like:
 
-<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/steps.png"/>
+<ol>
+    <li>Add numbers.</li>
+    <li>Check numbers.</li>
+    <li>Love numbers.</li>
+</ol>
 
 Steps need an extra line break after the final step (ie 2 full blank lines). If you don't do this, other markdown directly after them won't work. If you have a subheading after numbered steps, add a line break after this.
-
-To add a line break, put 2 spaces at the end of a piece of text.
 
 ##Tables
 
@@ -74,10 +80,16 @@ Create tables by separating headings with a '|' character. Add a row of hyphens 
 
     Fruit | Colour
     -|-
-    apple | green
-    banana | yellow
+    Apple | Green
+    Banana | Yellow
 
 This is what a table looks like on GOV.UK:
+
+Test type | Weekday | Evening, weekend and bank holiday
+-|-
+Theory test | £31 | £31
+Abridged theory | £24 | £24
+Practical test | £62 | £75
 
 ![Govspeak table](https://lh3.googleusercontent.com/nIoQuct82LmCfnYO9YQ6XsKX76_m6WWZmBgypmOfmuPmFKhT8kZWTJRqJuqJVB5OUyL9qRT_em0zJQIeWaVNz0MZXp98gOhtbzfTtUDgDCO24ceTW9NZnpWrBw)
 
@@ -87,11 +99,11 @@ This is what a table looks like on GOV.UK:
 
 The end of the URL path (so without https://www.gov.uk) comes straight after this in brackets, with no spaces in between:
 
-    [Income tax rates](/income-tax-rates)
+    [Income Tax rates](/income-tax-rates)
 
 This looks like:
 
-[Income tax rates](/income-tax-rates)
+[Income Tax rates](/income-tax-rates)
 
 ###External links
 
