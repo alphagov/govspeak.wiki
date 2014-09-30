@@ -78,18 +78,13 @@ Steps need an extra line break after the final step (ie 2 full blank lines). If 
 
 Create tables by separating headings with a '|' character. Add a row of hyphens for each column separated by '|' character below this. Then use the '|' character to separate items in each row:
 
-    Fruit | Colour
+    Test type | Weekday | Evening, weekend and bank holiday
     -|-
-    Apple | Green
-    Banana | Yellow
+    Theory test | £31 | £31
+    Abridged theory | £24 | £24
+    Practical test | £62 | £75
 
-This is what a table looks like on GOV.UK:
-
-Test type | Weekday | Evening, weekend and bank holiday
--|-
-Theory test | £31 | £31
-Abridged theory | £24 | £24
-Practical test | £62 | £75
+This is what that table looks like on GOV.UK:
 
 ![Govspeak table](https://lh3.googleusercontent.com/nIoQuct82LmCfnYO9YQ6XsKX76_m6WWZmBgypmOfmuPmFKhT8kZWTJRqJuqJVB5OUyL9qRT_em0zJQIeWaVNz0MZXp98gOhtbzfTtUDgDCO24ceTW9NZnpWrBw)
 
