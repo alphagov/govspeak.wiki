@@ -213,4 +213,4 @@ This creates an address box, which looks like this:
 
 ##Try it yourself
 
-Use David Singleton's [govspeak preview app](http://govspeak-preview.herokuapp.com/preview/) to try using govspeak.
+Use David Singleton's [govspeak preview app](http://govspeak-preview.herokuapp.com) to try using govspeak.
