@@ -12,25 +12,21 @@ The top-level headings on a page are automatically formatted as H1, so you don't
 
     ##This is an H2 subheading
     ###This is an H3 subheading
-    ####This is an H4 subheading 
 
 This is what they look like:
 
 ##This is an H2 subheading
 ###This is an H3 subheading
-####This is an H4 subheading 
 
 Don't skip heading levels - eg an H2 to an H4 (missing out H3). Don't insert an H1 anywhere.
 
-##Bold and italic
+##Bold text
 
-    **round some text** will turn it bold
-    *round some text* will italicise
+    **Double asterisks around text** will turn it bold. Use it sparingly. 
 
-This is what they look like:
+This is what it looks like:
 
-**some bold**
-*some italics*
+**Double asterisks around text** will turn it bold. Use it sparingly.
 
 ##Line breaks
 
@@ -66,11 +62,7 @@ We only use numbered lists for describing steps as part of a process. Do this by
 
 This looks like:
 
-<ol>
-    <li>Add numbers.</li>
-    <li>Check numbers.</li>
-    <li>Love numbers.</li>
-</ol>
+![Numbered steps](https://github.com/alphagov/govspeak/blob/wiki-images/assets/steps.png)
 
 Steps need an extra line break after the final step (ie 2 full blank lines). If you don't do this, other markdown directly after them won't work. If you have a subheading after numbered steps, add a line break after this.
 
@@ -92,23 +84,24 @@ This is what that table looks like on GOV.UK:
 
 ###Internal links
 
-The end of the URL path (so without https://www.gov.uk) comes straight after this in brackets, with no spaces in between:
+Use the end of the URL path (so https://www.gov.uk/tax-disc would be /tax-disc). The link text goes in square brackets, and the slug goes in standard brackets, with no spaces in between:
 
-    [Income Tax rates](/income-tax-rates)
+    [Renew your tax disc](/tax-disc).
 
 This looks like:
 
-[Income Tax rates](/income-tax-rates)
+[Renew your tax disc](/tax-disc).
 
 ###External links
 
 For external links, you need to include the full URL with http:// or www:
+Put the full stop within the square brackets if it's the end of a sentence.
 
-    [London Mural Preservation Society](http://londonmuralpreservationsociety.com/)
+    [UK Parliament.](http://www.parliament.uk)
 
 This looks like:
 
-![London Mural Preservation Society](https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/external_link.png)
+![External link](https://github.com/alphagov/govspeak/blob/wiki-images/assets/external-link.png)
 
 ###Download links
 
@@ -120,7 +113,7 @@ Use '$D' to place download links in a box that shows users they're going to down
 
 This is what download links look like:
 
-<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/download.png"/>
+![Download link](https://github.com/alphagov/govspeak/blob/wiki-images/assets/download.png)
 
 When linking to PDFs, don't put the trailing slash '/' at the end, as the link won't work.
 
@@ -140,19 +133,19 @@ To draw attention to content, you can use a variety of callouts. For example, yo
 
 ### Information callouts
 
-    ^This is an information callout.^
+    ^This is useful information that's worth knowing.^
     
 This looks like:
 
-<img src="https://raw.github.com/alphagov/govspeak/9912e3e1f37439926a1b2bbbd028ae70b7e10547/assets/information_callout.png"/>
+![Information callout](https://github.com/alphagov/govspeak/blob/wiki-images/assets/information.png)
 
 ### Warning callouts
 
-    %This is a warning callout.%
+    %You will be fined or put in prison if you don't do this thing.%
 
 This looks like:
 
-<img src="https://raw.github.com/alphagov/govspeak/9912e3e1f37439926a1b2bbbd028ae70b7e10547/assets/warning_callout.png"/>
+![Warning callouts](https://github.com/alphagov/govspeak/blob/wiki-images/assets/warning.png)
 
 ### Example callout
 
@@ -162,7 +155,7 @@ This looks like:
 
 This looks like:
 
-<img src="https://raw.github.com/alphagov/govspeak/9912e3e1f37439926a1b2bbbd028ae70b7e10547/assets/example.png"/>
+![Example](https://raw.github.com/alphagov/govspeak/9912e3e1f37439926a1b2bbbd028ae70b7e10547/assets/example.png)
 
 ##Answer summaries
 
@@ -192,10 +185,11 @@ Always put the longer one first - otherwise PCSOs will pick up the singular only
 ##Contacts
 
     $C
-    **Student Finance England**
-    Telephone: 0845 300 50 90
-    Minicom: 0845 604 44 34
-    Monday to Friday, 9am to 5pm
+    **Financial Conduct Authority**
+    <consumer.queries@fca.org.uk>
+    Telephone: 0800 111 6768
+    Monday to Friday, 8am to 6pm
+    Saturday, 9am to 1pm
     [Find out about call charges](/call-charges)
     $C
 
@@ -203,16 +197,20 @@ Remember to add a call charges link when there are telephone numbers.
 
 This creates a contact box, which looks like this:
 
-<img src="https://raw.github.com/alphagov/govspeak/9912e3e1f37439926a1b2bbbd028ae70b7e10547/assets/contact_details.png"/>
+![Contacts](https://github.com/alphagov/govspeak/blob/wiki-images/assets/contact.png)
 
 ##Addresses
 
     $A
-    Hercules House
-    Hercules Road
-    London SE1 7DU
+    HM Revenue and Customs 
+    Bradford 
+    BD98 1YY
     $A
 
 This creates an address box, which looks like this:
 
-<img src="https://raw.github.com/LambethCouncil/govspeak-drupal/master/example_images/address.png"/>
+![Addresses](https://github.com/alphagov/govspeak/blob/wiki-images/assets/address.png)
+
+##Try it yourself
+
+Use David Singleton's [govspeak preview app](http://govspeak-preview.herokuapp.com/preview/) to try using govspeak.
