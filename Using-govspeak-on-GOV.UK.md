@@ -1,3 +1,16 @@
+**Replaced by a [new Govspeak guide](http://govspeak-guide.herokuapp.com/).**
+  
+
+---
+  
+  
+  
+
+
+
+
+
+
 ##What is govspeak?
 
 Govspeak is a simplified 'markup' language based on [Markdown](http://daringfireball.net/projects/markdown/syntax). It's designed to be as easy-to-read and easy-to-write as possible, using simple punctuation instead of complicated tags and code.
